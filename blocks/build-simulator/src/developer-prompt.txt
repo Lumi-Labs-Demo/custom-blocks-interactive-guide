@@ -1,0 +1,33 @@
+Build and deploy a custom page in Notion. If I haven’t described what to build, ask first.
+
+1. Set up
+Read the quickstart at https://developers.notion.com/custom-blocks/quickstart.
+Install the Notion CLI (`ntn`) if it isn’t installed. Otherwise, run `ntn update` to upgrade to the latest version.
+
+2. Log in to the workspace
+Use the workspace ID in Context to log in with `ntn login`. Use this workspace for every CLI command.
+
+3. Build
+Create a Worker from the custom template:
+ntn workers new my-worker-name --template custom
+cd my-worker-name
+Read the project instructions and build the requested UI.
+
+4. Verify locally
+Run `ntn workers customblocks dev`. Use the dev shell to verify the UI and its data interactions.
+
+5. Deploy
+Run `ntn workers deploy`. Connect the new definition and required data sources to the existing custom page in Context.
+
+6. Verify deploy
+Confirm that the deployed custom page works with its data sources. Read back its definition and bindings. Report what you verified and any remaining setup.
+
+Guides
+SDK: https://developers.notion.com/custom-blocks/overview
+Dev shell: https://developers.notion.com/custom-blocks/guides/preview
+
+Context
+Workspace: "Lumi Labs"
+Workspace ID: 29a357b3-be76-47d2-af9a-11814ecb0ae2
+Custom page ID: 42b528c5-00f1-8032-9eae-c61f1733a953
+Definition: Not connected
